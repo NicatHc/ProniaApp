@@ -1,0 +1,68 @@
+﻿@model Product
+
+
+<h1 class="h3 mb-2 text-gray-800">Məhsul İdarəetməsi</h1>
+
+<div class="card shadow mb-4">
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary">Yeni Məhsul Yarat</h6>
+    </div>
+    <div class="card-body">
+        <form method="post" class="user">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="Name">Məhsul Adı</label>
+                        <input asp-for="Name" class="form-control" placeholder="Məs: Pronia Flower" />
+                        <span asp-validation-for="Name" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="Price">Qiymət</label>
+                        <input asp-for="Price" type="number" step="0.01" class="form-control" />
+                        <span asp-validation-for="Price" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="CategoryId">Kateqoriya</label>
+                        <select asp-for="CategoryId" class="form-control"
+                                asp-items="@(new SelectList(ViewBag.Categories, "Id", "Name"))">
+                            <option value="">-- Seçim edin --</option>
+                        </select>
+                        <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="ImageUrl">Əsas Şəkil URL</label>
+                        <input asp-for="ImageUrl" class="form-control" placeholder="https://..." />
+                        <span asp-validation-for="ImageUrl" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="SecondaryImageUrl">Köməkçi Şəkil URL</label>
+                        <input asp-for="SecondaryImageUrl" class="form-control" placeholder="https://..." />
+                        <span asp-validation-for="SecondaryImageUrl" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-group mb-4">
+                        <label asp-for="Description">Təsvir</label>
+                        <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary px-4">
+                            <i class="fas fa-plus"></i> Əlavə Et
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary px-4">Ləğv Et</a>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+

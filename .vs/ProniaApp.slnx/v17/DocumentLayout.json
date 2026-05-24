@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\services\\ifileuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\services\\ifileuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\services\\fileuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\services\\fileuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\proniaapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\proniaapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\controllers\\_404controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\controllers\\_404controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\viewmodels\\detailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\viewmodels\\detailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|c:\\users\\asus\\source\\repos\\proniaapp\\proniaapp\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C5B1AE8-E0D6-5060-A7EE-9DAA90DEDB24}|ProniaApp\\ProniaApp.csproj|solutionrelative:proniaapp\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:22:32.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Models\\Product.cs",
+              "RelativeToolTip": "ProniaApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T16:19:03.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T16:28:52.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T16:40:34.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAACcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T16:18:00.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T16:42:00.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProniaApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:19:25.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFileUploadService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Services\\IFileUploadService.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Services\\IFileUploadService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Services\\IFileUploadService.cs",
+              "RelativeToolTip": "ProniaApp\\Services\\IFileUploadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:12:50.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProniaApp",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\ProniaApp.csproj",
+              "RelativeDocumentMoniker": "ProniaApp\\ProniaApp.csproj",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\ProniaApp.csproj",
+              "RelativeToolTip": "ProniaApp\\ProniaApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T19:11:53.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileUploadService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Services\\FileUploadService.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Services\\FileUploadService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Services\\FileUploadService.cs",
+              "RelativeToolTip": "ProniaApp\\Services\\FileUploadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:12:15.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Program.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Program.cs",
+              "RelativeToolTip": "ProniaApp\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:18:40.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:07:41.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProniaApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:07:16.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_404Controller.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Controllers\\_404Controller.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Controllers\\_404Controller.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Controllers\\_404Controller.cs",
+              "RelativeToolTip": "ProniaApp\\Controllers\\_404Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:06:49.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Models\\Category.cs",
+              "RelativeToolTip": "ProniaApp\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:04:02.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\ViewModels\\DetailVM.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\ViewModels\\DetailVM.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\ViewModels\\DetailVM.cs",
+              "RelativeToolTip": "ProniaApp\\ViewModels\\DetailVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:03:12.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "ProniaApp\\ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "ProniaApp\\ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:03:00.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAAAP8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T16:45:07.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProniaApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProniaApp\\ProniaApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "ProniaApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T16:21:07.025Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
